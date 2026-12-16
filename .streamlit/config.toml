@@ -1,0 +1,20 @@
+# Streamlit configuration for AI Study Gap Finder.
+#
+# The light theme is forced here so an operating system or browser set to dark
+# mode can never repaint the inputs black or make the text invisible.
+
+[theme]
+base = "light"
+primaryColor = "#1D4ED8"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
+
+# The server section lets a public tunnel (cloudflared) and a phone WebView
+# (Expo Go) connect without CORS / XSRF rejections. The app is a demo running
+# behind a tunnel, so the cross-origin checks are relaxed on purpose.
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false

@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite database (runtime data, recreated by database.init_db)
+study_gap.db
+*.db-journal
+
+# Streamlit / secrets
+.streamlit/secrets.toml
+
+# Vercel local project link
+.vercel/
+
+# Trae workspace metadata
+.trae/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
