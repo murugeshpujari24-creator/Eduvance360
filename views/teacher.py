@@ -58,6 +58,17 @@ def _pct_or_dash(value):
     return "-" if value is None else "%d%%" % round(value * 100)
 
 
+def _score_text(value):
+    """Format a stored diagnosis score, tolerating legacy '71%' strings."""
+    if value is None:
+        return "0%"
+    try:
+        number = float(str(value).strip().rstrip("%"))
+    except ValueError:
+        return str(value)
+    return "%g%%" % number
+
+
 def _greeting():
     hour = datetime.now().hour
     if hour < 12:
@@ -874,7 +885,7 @@ def _card_mistake_diagnoses():
                 "**%s** &nbsp; %s &nbsp; <span style='color:#64748B'>%s / %s</span>"
                 % (
                     row["student_name"],
-                    styles.status_pill("%g%%" % float(row["score"] or 0), "med"),
+                    styles.status_pill(_score_text(row["score"]), "med"),
                     row["subject"] or "-",
                     row["topic"] or "-",
                 ),

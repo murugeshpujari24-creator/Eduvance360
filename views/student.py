@@ -542,7 +542,7 @@ def _render_practice_quiz(user, practice):
     diagnosis = ollama_service.analyze_test_mistakes(
         user["full_name"],
         practice["topic"],
-        _pct_or_dash(percent),
+        percent,
         wrong_texts,
         model=st.session_state.get("ollama_model", ollama_service.DEFAULT_MODEL),
         student_id=user["id"],
