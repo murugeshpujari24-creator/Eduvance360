@@ -722,9 +722,9 @@ def _create_quiz_card(user, subjects):
 
 # -------------------------------------------------------------- classroom feedback
 
-def _all_feedback():
+def _all_feedback(user):
     """Every three-colour entry from both feedback tables, newest first."""
-    demo_ids = _demo_student_ids()
+    demo_ids = _demo_student_ids(user)
     rows = []
     for row in db.list_classroom_feedback():
         rows.append(
@@ -756,7 +756,7 @@ def _all_feedback():
 
 def _classroom_feedback(user):
     st.markdown("### Classroom Feedback")
-    rows = _all_feedback()
+    rows = _all_feedback(user)
     if not rows:
         ui.empty_state("No classroom feedback has been recorded yet.")
         return
@@ -818,7 +818,7 @@ def _classroom_feedback(user):
 
 # ------------------------------------------------------------ reports & analytics
 
-def _student_performance():
+def _student_performance(user):
     """Per-student performance, newest data first, with a DEMO / LIVE tag."""
     stats = {}
     for row in db.list_attempts():
@@ -827,7 +827,7 @@ def _student_performance():
         entry["correct"] += row["score"]
         entry["total"] += row["total"]
 
-    alerts = {alert["student_id"]: alert for alert in _risk_alerts()}
+    alerts = {alert["student_id"]: alert for alert in _risk_alerts(user)}
 
     rows = []
     for student in db.list_users("student"):
@@ -890,7 +890,7 @@ def _card_mistake_diagnoses():
 
 def _reports(user):
     st.markdown("### Reports & Analytics")
-    rows = _student_performance()
+    rows = _student_performance(user)
     if not rows:
         ui.empty_state("No performance data recorded yet.")
         return

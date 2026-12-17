@@ -54,7 +54,6 @@ TRANSLATIONS = {
         # Authentication page (single centered card)
         "auth_tab_sign_in": "Sign In",
         "auth_tab_register": "Create Student Account",
-        "demo_credentials_expander": "Demo Evaluator Credentials (Click to View)",
         "ph_username": "Enter your username",
         "ph_password": "Enter your password",
         "ph_full_name": "e.g. Rohan Kumar",
@@ -85,12 +84,6 @@ TRANSLATIONS = {
         "password_reset": "Password updated for %s.",
         "account_status_changed": "Account %s is now %s.",
         "account_removed": "Account %s was removed.",
-        # Demo accounts card
-        "demo_accounts_title": "Demo accounts",
-        "demo_accounts_note": (
-            "Sample accounts seeded by database.py. Press Sign in to open a portal "
-            "in one click, or copy the username and password."
-        ),
         # Messages
         "wrong_credentials": "Incorrect username or password. Please try again.",
         "password_mismatch": "The two passwords do not match.",
@@ -98,13 +91,6 @@ TRANSLATIONS = {
         "account_ready": "Account created. You are now signed in.",
         "welcome_notification_title": "Welcome to AI Study Gap Finder",
         "welcome_notification_body": "Your account is ready. Start with a quiz to build your profile.",
-        "admin_bootstrap_note": "Default administrator created: %s / %s - please change the password after signing in.",
-        # Demo data
-        "demo_data_badge": "DEMO DATA",
-        "demo_section_title": "Demonstration data",
-        "demo_section_note": "Optional sample class, quizzes and feedback for a quick demonstration.",
-        "demo_already_loaded": "Demonstration data is already loaded.",
-        "load_demo": "Load demonstration data",
         # Sidebar
         "language": "Language",
         "menu": "Menu",
@@ -124,7 +110,6 @@ TRANSLATIONS = {
             "Feedback buttons run in the web interface and are saved to the local "
             "database. No wireless device is connected in this build."
         ),
-        "security_note": "Passwords are stored as salted PBKDF2-SHA256 hashes.",
     },
     "kn": {
         # Brand
@@ -159,7 +144,6 @@ TRANSLATIONS = {
         # Authentication page (single centered card)
         "auth_tab_sign_in": "ಸೈನ್ ಇನ್",
         "auth_tab_register": "ವಿದ್ಯಾರ್ಥಿ ಖಾತೆ ರಚಿಸಿ",
-        "demo_credentials_expander": "ನಮೂನಾ ಪರೀಕ್ಷಕರ ಖಾತೆ ವಿವರ (ವೀಕ್ಷಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ)",
         "ph_username": "ನಿಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರು ನಮೂದಿಸಿ",
         "ph_password": "ನಿಮ್ಮ ಗುಪ್ತಪದ ನಮೂದಿಸಿ",
         "ph_full_name": "ಉದಾ. ರೋಹನ್ ಕುಮಾರ್",
@@ -190,12 +174,6 @@ TRANSLATIONS = {
         "password_reset": "%s ನ ಗುಪ್ತಪದ ನವೀಕರಿಸಲಾಗಿದೆ.",
         "account_status_changed": "%s ಖಾತೆ ಈಗ %s.",
         "account_removed": "%s ಖಾತೆಯನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ.",
-        # Demo accounts card
-        "demo_accounts_title": "ನಮೂನಾ ಖಾತೆಗಳು",
-        "demo_accounts_note": (
-            "database.py ನಿಂದ ಸೃಷ್ಟಿಸಿದ ನಮೂನಾ ಖಾತೆಗಳು. ಒಂದೇ ಕ್ಲಿಕ್‌ನಲ್ಲಿ ಸೈನ್ ಇನ್ ಆಗಲು "
-            "ಬಟನ್ ಒತ್ತಿ, ಅಥವಾ ಬಳಕೆದಾರ ಹೆಸರು ಮತ್ತು ಗುಪ್ತಪದವನ್ನು ನಕಲಿಸಿ."
-        ),
         # Messages
         "wrong_credentials": "ತಪ್ಪಾದ ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಗುಪ್ತಪದ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
         "password_mismatch": "ಎರಡೂ ಗುಪ್ತಪದಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.",
@@ -203,13 +181,6 @@ TRANSLATIONS = {
         "account_ready": "ಖಾತೆ ರಚಿಸಲಾಗಿದೆ. ಈಗ ನೀವು ಸೈನ್ ಇನ್ ಆಗಿದ್ದೀರಿ.",
         "welcome_notification_title": "ಎಐ ಸ್ಟಡಿ ಗ್ಯಾಪ್ ಫೈಂಡರ್‌ಗೆ ಸ್ವಾಗತ",
         "welcome_notification_body": "ನಿಮ್ಮ ಖಾತೆ ಸಿದ್ಧವಾಗಿದೆ. ಪ್ರೊಫೈಲ್ ನಿರ್ಮಿಸಲು ಕ್ವಿಜ್‌ನಿಂದ ಪ್ರಾರಂಭಿಸಿ.",
-        "admin_bootstrap_note": "ಡೀಫಾಲ್ಟ್ ನಿರ್ವಾಹಕ ರಚಿಸಲಾಗಿದೆ: %s / %s - ಸೈನ್ ಇನ್ ಆದ ನಂತರ ಗುಪ್ತಪದ ಬದಲಾಯಿಸಿ.",
-        # Demo data
-        "demo_data_badge": "ನಮೂನಾ ಡೇಟಾ",
-        "demo_section_title": "ನಮೂನಾ ಡೇಟಾ",
-        "demo_section_note": "ತ್ವರಿತ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ ಐಚ್ಛಿಕ ನಮೂನಾ ತರಗತಿ, ಕ್ವಿಜ್ ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆ.",
-        "demo_already_loaded": "ನಮೂನಾ ಡೇಟಾ ಈಗಾಗಲೇ ಲೋಡ್ ಆಗಿದೆ.",
-        "load_demo": "ನಮೂನಾ ಡೇಟಾ ಲೋಡ್ ಮಾಡಿ",
         # Sidebar
         "language": "ಭಾಷೆ",
         "menu": "ಮೆನು",
@@ -229,7 +200,6 @@ TRANSLATIONS = {
             "ಪ್ರತಿಕ್ರಿಯೆ ಬಟನ್‌ಗಳು ವೆಬ್ ಇಂಟರ್‌ಫೇಸ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ ಮತ್ತು ಸ್ಥಳೀಯ "
             "ಡೇಟಾಬೇಸ್‌ಗೆ ಉಳಿಸಲಾಗುತ್ತದೆ. ಈ ಆವೃತ್ತಿಯಲ್ಲಿ ಯಾವುದೇ ವೈರ್‌ಲೆಸ್ ಸಾಧನ ಸಂಪರ್ಕಗೊಂಡಿಲ್ಲ."
         ),
-        "security_note": "ಗುಪ್ತಪದಗಳನ್ನು ಉಪ್ಪುಸಹಿತ PBKDF2-SHA256 ಹ್ಯಾಶ್ ಆಗಿ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ.",
     },
 }
 
